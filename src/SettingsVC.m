@@ -966,7 +966,7 @@ extern NSString *g_commitHash;
 			[self presentViewController:alert animated:YES completion:nil];
 		} custom:nil],
 		[Setting create:@"Delete and Redownload Geode" type:SettingTypeButton disabled:^BOOL(){
-			return (![[Utils getPrefs] boolForKey:@"JITLESS"] && ![[Utils getPrefs] boolForKey:@"FORCE_CERT_JIT"]) || (![Utils isSandboxed] || ![Utils isDevCert]);
+			return ![Utils isSandboxed] || ![Utils isDevCert];
 		} visible:nil prefsKey:nil switchTag:0 action:^{
 			if ([VerifyInstall verifyGeodeInstalled]) {
 				NSError* err;

@@ -1,3 +1,4 @@
+// TODO: fix logic if you use import ipa, and delete Geode.ios.dylib, you cant tap Download because it expects gd to be verified
 #import "EnterpriseCompare.h"
 #import "GeodeInstaller.h"
 #import "LCUtils/GCSharedUtils.h"
@@ -27,7 +28,7 @@
 extern NSString* g_commitHash;
 
 #define LOCAL_BUILD 0
-#define LOCAL_URL "http://192.168.1.22:3000/Geometry-2.208.ipa"
+#define LOCAL_URL "http://192.168.1.22:3000/Geometry-2.209.ipa"
 
 @interface RootViewController ()
 
