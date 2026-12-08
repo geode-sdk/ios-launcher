@@ -1,106 +1,75 @@
-# Getting Started on Installing Geode
-This page **will help you install Geode on your iDevice**. Unlike other platforms, installing Geode on iOS is not straightforward because of Apple's strict policy of not directly allowing apps outside of the App Store.
+# Installing Geode on iOS
+
+This page helps you install Geode on your iPhone or iPad. Installing Geode on iOS takes a few extra steps because of Apple's app restrictions.
 
 > [!WARNING]
-> Geode **only works from iOS 14 to the latest iOS version**. Geode will not work on iOS versions below iOS 14.
+> Geode only works on **iOS 14 or later**.
 
 > [!TIP]
-> By iOS version (or iPadOS version), it's not talking about the model (like iPhone 12), but it's instead talking about the **software version** the device is running on.
+> Not sure which iOS version you have? This is your **software version** (not your iPhone/iPad model, like iPhone 12). Check [Apple's guide](https://support.apple.com/en-us/109065).
 
-> [!TIP]
-> If you **don't know the iOS version of your iDevice**, follow [this page from Apple](https://support.apple.com/en-us/109065) to check your iOS version.
+## Need help?
 
-| Method | Supported iOS | Computer Required | Mod Support | Price |
-| ------ | ------------- | ----------------- | ----------------- | ----- |
-| [SideStore](/MODERN-IOS-INSTALL.md) | iOS 14+ | First-time setup only | Full (JIT) / Partial (JIT-less) | Free |
-| [LiveContainer](/LIVECONTAINER-INSTALL-GUIDE.md) | iOS 15+ | First-time setup only | Full (JIT) / Partial (JIT-less) | Free |
-| [Apple Developer Certificate](/APPLE-DEV-CERT-INSTALL-GUIDE.md) | iOS 14+ | No* | Full (JIT) / Partial (JIT-less) | Paid |
-| [Free Certificates](/ENTERPRISE-INSTALL-GUIDE.md) | iOS 14+ | No | Partial | Free |
-| [TrollStore / Jailbreak](/OLD-IOS-INSTALL.md) | iOS 14 - 26.0.1 (versions may vary depending on Device) | No* | Full (Native JIT) | Free |
+If you're stuck, get help from the [Geode Discord server](https://discord.gg/9e43WMKzhp):
 
-In case you still do not know which installation method to use, look at the image below (starting on the white box) to see which guide you should use. (ending on the green box)
-![](screenshots/geode_path.png)
+1. Join the server.
+2. During onboarding, select **Get support**.
+3. Create a post in **#help** with your issue and what you already tried.
+
+If you missed onboarding, go to **Channels & Roles** and select **Get support**.
+
+## Which method should I use?
+
+Use the first option that fits you. **Click a guide name (blue link) to open it:**
+
+1. **[TrollStore](./OLD-IOS-INSTALL.md) (Recommended)**
+   - Best option if your device/iOS version supports it.
+   - **Supported iOS:** 14.0 - 16.6.1, 16.7 RC, 17.0 (depends on device).
+   - Easiest setup and most reliable.
+   - **No computer required** on most supported setups.
+
+2. **[SideStore (JIT-less)](./MODERN-IOS-INSTALL.md) (Recommended for most people)**
+   - Best option if TrollStore is not available for you.
+   - **Supported iOS:** iOS 14+ (iOS 16+ recommended).
+   - Free, works on modern iOS versions.
+   - Needs a computer for first-time setup. On iOS 27, you can use [siboot](https://github.com/FrizzleM/siboot) instead (no computer).
+   - **JIT-less is recommended.**
+
+3. **[LiveContainer + SideStore](./LIVECONTAINER-INSTALL-GUIDE.md)**
+   - Use this if you already use SideStore and want to save app slots, or if SideStore alone doesn't work well for you.
+   - **Supported iOS:** iOS 15+ (iOS 16+ recommended).
+   - Same general compatibility as SideStore, but with extra setup.
+
+4. **[Free (Enterprise) Certificate](./ENTERPRISE-INSTALL-GUIDE.md) (Last resort)**
+   - Only use this if you cannot use TrollStore and cannot install SideStore.
+   - **Supported iOS:** iOS 14+.
+   - More limited, slower to use, and less reliable.
 
 > [!NOTE]
-> The guides are accessible by clicking on the names of each guide on the table.
-> \
-> \
-> TrollStore method also has an option to install a jailbreak tweak if you prefer to use Geode that way.
-> \
-> \
-> Apple Developer Certificate method only requires a computer if you want to enable JIT. LiveContainer indirectly requires a computer as LiveContainer itself has to be sideloaded through SideStore
+> **JIT-less vs JIT:** JIT-less is the recommended mode. JIT needs extra setup and is less convenient, so most users should stick with JIT-less.
 
-# Which Method is The Most Suitable For You?
-> [!NOTE]
-> Methods that say **"can go up to full support"** mean the method provides **partial mod support by default (JIT-less)**, but can be extended to **full mod support (JIT)**. Full mod support **always requires a computer to set up**.
-> \
-> \
-> Don't worry, your favorite mods like **CBF, Eclipse, Globed and more will work out of the box** on **partial mod support (JIT-less)**.
-> \
-> \
-> Methods that **support the latest iOS versions** work on **iOS 14 or above** (iOS 14 being the minimum version for the Geode launcher). The exception is **LiveContainer**, which requires **iOS 15 or above**.
+## Quick comparison
 
-Here's a comparison of all methods for you to see which method is the most suitable for you:
+| Method | Supported iOS | Computer | Cost |
+| --- | --- | --- | --- |
+| [TrollStore](./OLD-IOS-INSTALL.md) | 14.0 - 16.6.1, 16.7 RC, 17.0 (varies) | Depends on iOS version/device | Free |
+| [SideStore](./MODERN-IOS-INSTALL.md) | 14+ (16+ recommended) | Yes (first-time setup); on iOS 27, use siboot (no computer) | Free |
+| [LiveContainer](./LIVECONTAINER-INSTALL-GUIDE.md) | 15+ (16+ recommended) | Yes (first-time setup); on iOS 27, use siboot (no computer) | Free |
+| [Free Certificate](./ENTERPRISE-INSTALL-GUIDE.md) | 14+ | No | Free |
 
-## TrollStore
-🌟 If your device supports it, this is THE best option to install Geode 🌟
-### Pros
-- Full mod support
-- Easy to setup
-- Works very reliably
+## Common setup notes (SideStore / LiveContainer)
 
-### Cons
-- Limited iOS version support (iOS 14 - 17.0, excluding 16.7.x+ and 17.0.x+)
-- May need to jailbreak to install (can lead to some apps not working if not properly removed)
+These apply to the **SideStore** and **LiveContainer** guides.
 
-## SideStore
-🚀 If you have a computer, don't want to pay for a certificate, and your device is on the latest iOS version, this is the best option to install Geode 🚀
-### Pros
-- Can go up to full mod support
-- Supports up to the latest version of iOS
-- Works reliably
+### LocalDevVPN
+SideStore (including the built-in SideStore inside LiveContainer) needs LocalDevVPN for some steps, like refreshing apps and enabling JIT.
 
-### Cons
-- Has some limitation on the amount of apps you can install due to Apple's restrictions (3 active apps and 10 app ID)
-- Requires a computer to set up
-- Will expire in 7 days if you don't frequently refresh it
+- App Store link: [LocalDevVPN](https://apps.apple.com/us/app/localdevvpn/id6755608044)
+- Use **Wi-Fi** (LocalDevVPN does not work on cellular).
+- When a guide says to enable it, turn it on before continuing.
 
-## Apple Developer Certificate
-💲 If you can pay for a certificate and don't have a computer, this is the best option to install Geode 💲
-### Pros
-- Can go up to full mod support
-- Supports up to the latest version of iOS
-- If you want to install apps other than Geode, this method does not have any app limits unlike SideStore
+### Computer tools (first-time setup)
+- [iLoader](https://github.com/nab138/iloader/releases) (used to install SideStore/LiveContainer and place pairing files)
+- Windows only: [iTunes](https://apps.microsoft.com/detail/9pb2mz1zmb1s)
+- Linux/Chromebook only: install `usbmuxd` with your distro package manager
 
-### Cons
-- Apple developer certificates are paid
-- Your certificate might get hit by Apple on a revoke wave, causing apps installed with it to crash
-- Requires computer **if you want full mod support** (setting it up with partial mod support can be on device, no computer required)
-
-## Free Certificates
-❌ This is THE worst way to install Geode, and **should be avoided unless absolutely necessary** (such as not having a computer, not being able to pay for a certificate, or your device not supporting a great on-device option like TrollStore) ❌
-
-### Pros
-- Does not require a computer
-- Supports up to the latest version of iOS
-- Completely free to set up
-
-### Cons
-- Cannot go up to full mod support (JIT-less only)
-- Takes a lot of storage, atleast 400 MB (as it involves installing a patched version of Geometry Dash)
-- Time consuming to set up and use (as it not only involves finding the right certificate to install Geode, but it also involves having to patch Geode everytime you install, update, enable or disable mods or update Geode itself)
-- Works unreliably, can run into issues
-- Geode might get revoked, causing it to crash when trying to open it
-- Violates Apple's Terms of Service (as you're using a leaked certificate that was previously used by a company)
-
-## LiveContainer
-👍 If you have SideStore and don't want to waste an active app and app ID slot, this is the best way to install Geode 👍
-### Pros
-- Can go up to full mod support
-- Supports up to the latest version of iOS
-- Completely free to set up
-- Useful with SideStore, as it will let you preserve an active app and app ID slot 
-
-### Cons
-- Requires a computer (as it's supposed to be used together with SideStore)
-- Might require some extra setup
