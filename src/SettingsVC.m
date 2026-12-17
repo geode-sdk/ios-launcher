@@ -19,6 +19,7 @@
 #import <UniformTypeIdentifiers/UniformTypeIdentifiers.h>
 #include <dlfcn.h>
 #include <spawn.h>
+#import "Views/Settings/SettingsView.h"
 
 #import "Patcher.h"
 
@@ -1077,7 +1078,9 @@ extern NSString *g_commitHash;
 		[Setting create:@"Change .ipa loc to Docs".loc.loc type:SettingTypeToggle disabled:nil visible:nil prefsKey:@"HELPER_IPA_DOCS" switchTag:26 action:nil custom:nil],
 		[Setting simpleCreate:@"developer.testbundleaccess".loc type:SettingTypeButton action:^{
 			// Test GD Bundle Access (testbundleaccess) why do i always use it for testing? its quicker! Test Bundle Access
-			[Utils showNotice:self title:[Utils getGDDocPath]];
+			//[Utils showNotice:self title:[Utils getGDDocPath]];
+			[self presentViewController:[SwiftVCFactory create] animated:YES completion:nil];
+
 			// [Patcher patchGeode:^(BOOL success, NSString *error) {
 			// 	AppLog(@"Patched Geode (Success: %@, Error: %@)", (success) ? @"YES" : @"NO", error);
 			// 	[Utils showNotice:self title:@"patch"];
