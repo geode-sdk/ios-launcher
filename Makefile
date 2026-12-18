@@ -15,7 +15,7 @@ else
 Geode_CODESIGN_FLAGS = -Sentitlements.xml
 endif
 
-Geode_FILES = $(wildcard src/*.m) $(wildcard src/*.mm) $(wildcard src/views/*.m) $(wildcard src/components/*.m) $(wildcard src/LCUtils/*.m) fishhook/fishhook.c $(wildcard MSColorPicker/MSColorPicker/*.m) $(wildcard GCDWebServer/GCDWebServer/*/*.m)
+Geode_FILES = $(wildcard src/*.m) $(wildcard src/*.mm) $(wildcard src/Views/*.swift) $(wildcard src/Views/Settings/*.swift) $(wildcard src/Utilities/*.swift) $(wildcard src/views/*.m) $(wildcard src/components/*.m) $(wildcard src/LCUtils/*.m) fishhook/fishhook.c $(wildcard MSColorPicker/MSColorPicker/*.m) $(wildcard GCDWebServer/GCDWebServer/*/*.m)
 Geode_FRAMEWORKS = UIKit CoreGraphics Security
 #Geode_CFLAGS = -fobjc-arc -IGCDWebServer/GCDWebServer/Core -IGCDWebServer/GCDWebServer/Requests -IGCDWebServer/GCDWebServer/Responses -Wno-deprecated-declarations
 Geode_CFLAGS = -fobjc-arc -IGCDWebServer/GCDWebServer/Core -IGCDWebServer/GCDWebServer/Requests -IGCDWebServer/GCDWebServer/Responses
@@ -26,6 +26,8 @@ Geode_CXXFLAGS = -std=c++17 -I./include
 Geode_LIBRARIES = archive # thats dumb
 $(APPLICATION_NAME)_LDFLAGS = -e _GeodeMain -rpath @loader_path/Frameworks
 #$(APPLICATION_NAME)_LDFLAGS = -e _GeodeMain -rpath @loader_path/Frameworks -L./libs -lLIEF -lstdc++
+$(APPLICATION_NAME)_SWIFT_BRIDGING_HEADER = src/Geode-Bridging-Header.h
+# $(APPLICATION_NAME)_SWIFTFLAGS += -import-objc-header $(THEOS_PROJECT_DIR)/Geode-Bridging-Header.h
 
 include $(THEOS_MAKE_PATH)/application.mk
 SUBPROJECTS += ZSign TweakLoader WebServerLib PlatformConsole TestJITLess EnterpriseLoader CAHighFPS

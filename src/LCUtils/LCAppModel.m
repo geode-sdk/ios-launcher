@@ -1,5 +1,5 @@
 #import "LCAppModel.h"
-#import "src/LCUtils/LCUtils.h"
+#import "LCUtils.h"
 
 @implementation LCAppModel
 

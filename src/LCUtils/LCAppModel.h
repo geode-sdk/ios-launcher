@@ -1,5 +1,5 @@
-#import "src/LCUtils/LCAppInfo.h"
-#import "src/LCUtils/LCUtils.h"
+#import "LCAppInfo.h"
+#import "LCUtils.h"
 #import <Foundation/Foundation.h>
 #import <UIKit/UIKit.h>
 
