@@ -85,6 +85,7 @@ BOOL hasDoneUpdate = NO;
 + (void)startGDInstall:(RootViewController*)root url:(NSURL*)url {
 	@autoreleasepool {
 		[[Utils getPrefs] setBool:NO forKey:@"GDNeedsUpdate"];
+		[[Utils getPrefs] setObject:@"NO" forKey:@"PATCH_CHECKSUM"];
 		// https://github.com/khanhduytran0/LiveContainer/blob/d950e0501944282d757bc5c3b60557d8b64e43c9/LiveContainerSwiftUI/LCAppListView.swift#L348
 		NSFileManager* fm = [NSFileManager defaultManager];
 		[fm removeItemAtURL:[[LCPath bundlePath] URLByAppendingPathComponent:[Utils gdBundleName]] error:nil];
