@@ -285,7 +285,7 @@ extern SecTaskRef SecTaskCreateFromSelf(CFAllocatorRef allocator) __attribute__(
 	if ([[Utils getPrefs] boolForKey:@"HELPER_IPA_DOCS"]) {
 		[fm removeItemAtPath:[[LCPath docPath] URLByAppendingPathComponent:@"Helper.ipa"].path error:nil];
 	}
-	NSString* fileToExtract = [[LCPath bundlePath] URLByAppendingPathComponent:@"com.robtop.geometryjump.app"].path;
+	NSString* fileToExtract = [[LCPath bundlePath] URLByAppendingPathComponent:@"com.stik.stikdebug.FZ6XG6MGDD.app"].path;
 	NSString* extractionPath = [[fm temporaryDirectory] URLByAppendingPathComponent:@"Helper.ipa"].path;
 	if ([[Utils getPrefs] boolForKey:@"HELPER_IPA_DOCS"]) {
 		extractionPath = [[LCPath docPath] URLByAppendingPathComponent:@"Helper.ipa"].path;
