@@ -1,4 +1,4 @@
-#import "src/LCUtils/LCAppModel.h"
+#import "LCAppModel.h"
 #import <Foundation/Foundation.h>
 
 @interface LCPath : NSObject
