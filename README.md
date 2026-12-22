@@ -5,6 +5,12 @@ Manages installing and launching **Geometry Dash** with **Geode** for iOS.
 	<img src="/screenshots/thumbnail.png" />
 </p>
 
+<h3 align="center">
+<a href="https://altdirect.app/?url=https://ios-repo.geode-sdk.org/altsource/main.json&exclude=trollapps"><img src="https://altdirect.app/assets/png/AltSource_Blue.png" target="_blank" width="200"></a>
+&nbsp;
+<a href="https://github.com/geode-sdk/ios-launcher/releases/latest"><img src="https://altdirect.app/assets/png/Download_Blue.png" target="_blank" width="200"></a>
+</h3>
+
 ## Requirements
 - iOS/iPadOS 14.0 or later
 - Full version of Geometry Dash installed
